@@ -110,4 +110,4 @@ $$
 
 Donde:
 * **x** = Número de clientes de tipo **A** y **B** que fueron exitosamente asignados.
-* **y** = Número total de clientes en el universo original a asignar.
+* **y** = Número total de clientes en el universo original a asignar
