@@ -1,4 +1,4 @@
-# README para Evaluadores: Modelo de Optimización de Carteras
+# README 
 
 ## Resumen del Proyecto
 
@@ -100,7 +100,7 @@ Al ejecutar el comando anterior, ocurrirán dos cosas:
 
 ---
 
-## 📊 Métrica de Evaluación
+## Métrica de Evaluación
 
 El éxito del modelo se mide a través de una métrica de cobertura de clientes prioritarios, definida como:
 
