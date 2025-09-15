@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.1">
+  <diagram id="codeviz-diagram" name="System Diagram">
+    <mxGraphModel dx="1042" dy="1389" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="base-diagram-group" value="" style="html=1;whiteSpace=wrap;container=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;fillOpacity=20;strokeWidth=2;containerType=none;recursiveResize=0;movable=1;resizable=1;autosize=0;dropTarget=0" parent="1" vertex="1">
+          <mxGeometry x="20" width="1028" height="798" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization_system_boundary" value="" style="html=1;whiteSpace=wrap;container=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;fillOpacity=20;strokeWidth=2;containerType=none;recursiveResize=0;movable=1;resizable=1;autosize=0;dropTarget=0" parent="base-diagram-group" vertex="1">
+          <mxGeometry x="40" y="105" width="988" height="588" as="geometry" />
+        </mxCell>
+        <mxCell id="main_app_boundary" value="" style="html=1;whiteSpace=wrap;container=1;fillColor=#ffe6cc;strokeColor=#d79b00;dashed=1;fillOpacity=20;strokeWidth=2;containerType=none;recursiveResize=0;movable=1;resizable=1;autosize=0;dropTarget=0" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="484.46428571428567" y="-34" width="296" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="main_orchestrator" value="Main Orchestrator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="main_app_boundary" vertex="1">
+          <mxGeometry x="81.53999999999999" y="106" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="report_generator" value="Report Generator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="main_app_boundary" vertex="1">
+          <mxGeometry x="89.85714285714286" y="196" width="115" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="main_app_boundary_label" value="Main Application" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=white;spacing=5" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="492.46428571428567" y="-26" width="220" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="data_loader_boundary" value="" style="html=1;whiteSpace=wrap;container=1;fillColor=#60a917;strokeColor=#2D7600;dashed=1;fillOpacity=20;strokeWidth=2;containerType=none;recursiveResize=0;movable=1;resizable=1;autosize=0;dropTarget=0;fontColor=#ffffff;" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="761" y="252" width="227" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="load_data_component" value="Load Data Function" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="data_loader_boundary" vertex="1">
+          <mxGeometry x="59" y="106" width="127" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="data_loader_boundary_label" value="Data Loader" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=white;spacing=5" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="769" y="260" width="151" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="feature_engineering_boundary" value="" style="html=1;whiteSpace=wrap;container=1;fillColor=#6a00ff;strokeColor=#3700CC;dashed=1;fillOpacity=20;strokeWidth=2;containerType=none;recursiveResize=0;movable=1;resizable=1;autosize=0;dropTarget=0;fontColor=#ffffff;" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="280" y="252" width="531" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="calc_executive_value" value="Calculate Executive Value" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="feature_engineering_boundary" vertex="1">
+          <mxGeometry x="128" y="93" width="159" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="calc_executive_cost" value="Calculate Executive Cost" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="feature_engineering_boundary" vertex="1">
+          <mxGeometry x="320" y="73" width="154" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="create_abt_component" value="Create ABT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="feature_engineering_boundary" vertex="1">
+          <mxGeometry x="50" y="43" width="78" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="feature_engineering_boundary_label" value="Feature Engineering" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=white;spacing=5" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="277" y="260" width="455" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization_model_boundary" value="" style="html=1;whiteSpace=wrap;container=1;fillColor=#a20025;strokeColor=#6F0000;dashed=1;fillOpacity=20;strokeWidth=2;containerType=none;recursiveResize=0;movable=1;resizable=1;autosize=0;dropTarget=0;fontColor=#ffffff;" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="40" y="252" width="269" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="solve_assignment_problem_component" value="Solve Assignment Problem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="optimization_model_boundary" vertex="1">
+          <mxGeometry x="20" y="106" width="169" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization_model_boundary_label" value="Optimization Model" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=white;spacing=5" parent="optimization_system_boundary" vertex="1">
+          <mxGeometry x="48" y="260" width="193" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization_system_boundary_label" value="Optimization System" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=white;spacing=5" parent="base-diagram-group" vertex="1">
+          <mxGeometry x="48" y="113" width="912" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="data_analyst" value="Data Analyst" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="base-diagram-group" vertex="1">
+          <mxGeometry x="580.0042857142856" y="113" width="88" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="input_data_sources" value="Input Data Sources" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="base-diagram-group" vertex="1">
+          <mxGeometry x="822.5" y="718" width="124" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="output_reports" value="Output Reports" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5" parent="base-diagram-group" vertex="1">
+          <mxGeometry x="678.25" y="718" width="104" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="base-diagram-group_label" value="Base Diagram" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=white;spacing=5" parent="1" vertex="1">
+          <mxGeometry x="28" y="8" width="952" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-data_analyst-main_orchestrator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="data_analyst" target="main_orchestrator" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-data_analyst-main_orchestrator_label" value="Invokes | CLI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-data_analyst-main_orchestrator" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-load_data_component" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="main_orchestrator" target="load_data_component" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-load_data_component_label" value="Calls to load data" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-main_orchestrator-load_data_component" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-load_data_component-input_data_sources" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="load_data_component" target="input_data_sources" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-load_data_component-input_data_sources_label" value="Reads from" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-load_data_component-input_data_sources" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-calc_executive_value" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="main_orchestrator" target="calc_executive_value" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-calc_executive_value_label" value="Calls to calculate executive value" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-main_orchestrator-calc_executive_value" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-calc_executive_cost" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="main_orchestrator" target="calc_executive_cost" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-calc_executive_cost_label" value="Calls to calculate executive cost" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-main_orchestrator-calc_executive_cost" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-create_abt_component" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="main_orchestrator" target="create_abt_component" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-create_abt_component_label" value="Calls to create ABT" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-main_orchestrator-create_abt_component" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-solve_assignment_problem_component" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="main_orchestrator" target="solve_assignment_problem_component" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-solve_assignment_problem_component_label" value="Calls to solve optimization problem" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-main_orchestrator-solve_assignment_problem_component" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-report_generator-output_reports" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="report_generator" target="output_reports" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-report_generator-output_reports_label" value="Writes to" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-report_generator-output_reports" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-report_generator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#808080;strokeWidth=2;jumpStyle=arc;jumpSize=10;spacing=15;labelBackgroundColor=white;labelBorderColor=none" parent="1" source="main_orchestrator" target="report_generator" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-e-main_orchestrator-report_generator_label" value="Triggers report generation" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-e-main_orchestrator-report_generator" vertex="1" connectable="0">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
